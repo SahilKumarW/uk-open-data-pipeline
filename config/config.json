@@ -1,0 +1,5 @@
+{
+    "ons_api_url": "https://api.beta.ons.gov.uk/v1/datasets/labour-market-statistics/timeseries/unem01/data",
+    "database_path": "sqlite:///database/uk_data.db",
+    "processed_file": "data/processed/cleaned_unemployment.csv"
+}

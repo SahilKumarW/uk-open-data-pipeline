@@ -1,0 +1,83 @@
+2026-05-11 23:39:59,613 - INFO - Pipeline execution started
+2026-05-11 23:40:13,008 - INFO - Fetching data from ONS API
+2026-05-11 23:40:13,208 - ERROR - API request failed: 404
+2026-05-11 23:40:18,421 - ERROR - Error during data processing
+Traceback (most recent call last):
+  File "C:\Users\c25084989\OneDrive - Cardiff University\Desktop\uk-open-data-pipeline\scripts\process_data.py", line 16, in <module>
+    latest_file = sorted(glob.glob("data/raw/*.csv"))[-1]
+IndexError: list index out of range
+2026-05-11 23:40:21,395 - ERROR - Error storing data
+Traceback (most recent call last):
+  File "C:\Users\c25084989\OneDrive - Cardiff University\Desktop\uk-open-data-pipeline\scripts\store_data.py", line 16, in <module>
+    df = pd.read_csv(config["processed_file"])
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+FileNotFoundError: [Errno 2] No such file or directory: 'data/processed/cleaned_unemployment.csv'
+2026-05-11 23:40:21,559 - INFO - Pipeline execution completed
+2026-05-11 23:44:09,815 - INFO - Pipeline execution started
+2026-05-11 23:44:12,823 - INFO - Fetching data from ONS API
+2026-05-11 23:44:13,177 - ERROR - API request failed: 404
+2026-05-11 23:44:16,041 - ERROR - Error during data processing
+Traceback (most recent call last):
+  File "C:\Users\c25084989\OneDrive - Cardiff University\Desktop\uk-open-data-pipeline\scripts\process_data.py", line 16, in <module>
+    latest_file = sorted(glob.glob("data/raw/*.csv"))[-1]
+IndexError: list index out of range
+2026-05-11 23:44:19,725 - ERROR - Error storing data
+Traceback (most recent call last):
+  File "C:\Users\c25084989\OneDrive - Cardiff University\Desktop\uk-open-data-pipeline\scripts\store_data.py", line 16, in <module>
+    df = pd.read_csv(config["processed_file"])
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+FileNotFoundError: [Errno 2] No such file or directory: 'data/processed/cleaned_unemployment.csv'
+2026-05-11 23:44:19,976 - INFO - Pipeline execution completed
+2026-05-11 23:45:37,861 - INFO - Pipeline started
+2026-05-11 23:45:40,073 - INFO - Fetching data from ONS API
+2026-05-11 23:45:40,265 - ERROR - Error during data fetch
+Traceback (most recent call last):
+  File "C:\Users\c25084989\OneDrive - Cardiff University\Desktop\uk-open-data-pipeline\scripts\fetch_data.py", line 27, in <module>
+    raise Exception(f"API request failed: {response.status_code}")
+Exception: API request failed: 404
+2026-05-11 23:45:42,412 - ERROR - Error during data processing
+Traceback (most recent call last):
+  File "C:\Users\c25084989\OneDrive - Cardiff University\Desktop\uk-open-data-pipeline\scripts\process_data.py", line 16, in <module>
+    latest_file = sorted(glob.glob("data/raw/*.csv"))[-1]
+IndexError: list index out of range
+2026-05-11 23:45:45,108 - ERROR - Error storing data
+Traceback (most recent call last):
+  File "C:\Users\c25084989\OneDrive - Cardiff University\Desktop\uk-open-data-pipeline\scripts\store_data.py", line 16, in <module>
+    df = pd.read_csv(config["processed_file"])
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\parsers\readers.py", line 1880, in _make_engine
+    self.handles = get_handle(
+  File "C:\Program Files\Python310\lib\site-packages\pandas\io\common.py", line 873, in get_handle
+    handle = open(
+FileNotFoundError: [Errno 2] No such file or directory: 'data/processed/cleaned_unemployment.csv'
+2026-05-11 23:45:45,372 - INFO - Pipeline completed successfully
+2026-05-11 23:47:32,940 - INFO - Pipeline started
+2026-05-11 23:47:34,820 - INFO - Downloading CSV dataset
+2026-05-11 23:47:36,075 - INFO - Raw data saved to data/raw/dataset_20260511_234736.csv
+2026-05-11 23:47:38,307 - INFO - Processing file: data/raw\dataset_20260511_234736.csv
+2026-05-11 23:47:38,351 - INFO - Data cleaned successfully
+2026-05-11 23:47:41,282 - INFO - Data stored successfully
+2026-05-11 23:47:41,538 - INFO - Pipeline completed successfully
